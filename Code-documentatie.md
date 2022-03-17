@@ -1,3 +1,37 @@
+# Algemeen
+* within the whole application we make use of the vue [composition api](https://vuejs.org/guide/extras/composition-api-faq.html#what-is-composition-api). this means everyting goes inside of the `setup(){}` function. so do not use the vue options api
+
+
+* In the global store `store/index.ts` there is a variable called is loading. this is used to show an loading icon when the api response is loading. To make use of this set it to true just before you make the api call and when it has responded with status code >=200 && <=299 you set it back to false. then in you component you get the state with a getter and computed function and with a v-if you check if it is true or false
+
+_this is in you store file under actions_
+`getAllTribes: async (context: any) => {
+      context.rootState.loading = true;
+      const { data, status } = await tribeService.getAllTribes();
+      if (status >= 200 && status <= 299) {
+        context.rootState.loading = false;
+        context.commit("SET_TRIBE_LIST", data);
+      }
+    },`
+
+then in your component
+first you import the loading component from `import {Loader} from "@/components/loader/loader.vue"`
+then you register it in the components section: `components: {Loader, ...otherComponents},`
+and then you can use it inside the template section.
+`<Loader v-if="loading" />
+<div v-else>content</div>`
+
+then you have to import the store (asuming you know how this works) and create a computed property with the getter to the loader.
+`setup() {
+const store = useStore();
+const loading = computed(():boolean => store.getters["isLoading"]);
+return {loading}
+}`
+
+# computed property
+the computed property is part of the reactive api. it watches the data that is inside it want when it changes it syncs with the screen.
+[computed property](https://vuejs.org/guide/essentials/computed.html#basic-example)
+
 # Vuex
 We use vuejs with vuex as state management. Vuex is used to store the state of different components and pages within the application. The store will be made out of different modules. A module is a part of the store based on the data it holds. e.g. we have a store called tribes that holds all the information and functions that are a part of the functionality 'tribe'. A store is made up of four different parts
 `state: {
