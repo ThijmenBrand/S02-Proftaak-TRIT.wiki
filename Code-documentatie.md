@@ -1,4 +1,4 @@
-# Vuejs
+# Vuex
 We use vuejs with vuex as state management. Vuex is used to store the state of different components and pages within the application. The store will be made out of different modules. A module is a part of the store based on the data it holds. e.g. we have a store called tribes that holds all the information and functions that are a part of the functionality 'tribe'. A store is made up of four different parts
 `state: {
   exampleArray: [],
