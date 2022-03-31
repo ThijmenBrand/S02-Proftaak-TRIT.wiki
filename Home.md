@@ -8,4 +8,5 @@ Om een goed beeld te krijgen van wanneer iets klaar is hebben we een Defenition 
 * Code is gepusht naar github.
 * Code is gereviewd door minimaal twee groepsleden.
 * Feature werk naar behoren en is gestyled.
+* Code is geunittest
 
