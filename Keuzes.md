@@ -1,0 +1,1 @@
+Binnen het project worden verschillende software keuzes gemaakt. Deze keuzes zullen hier worden gedocumenteerd
