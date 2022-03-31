@@ -5,7 +5,7 @@ De twee applicaties zullen samenhang hebben in de vorm van een api. Er is dus ee
 
 ## DoD
 Om een goed beeld te krijgen van wanneer iets klaar is hebben we een Defenition of Done opgesteld. Deze luidt als volgt
-•	Code is geunit test.
-•	Code is gepusht naar github.
-•	Code is gereviewd door minimaal twee groepsleden.
-•	Code is goedgekeurd door stakeholder (bedrijf).
+* Code is gepusht naar github.
+* Code is gereviewd door minimaal twee groepsleden.
+* Feature werk naar behoren en is gestyled.
+
