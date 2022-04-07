@@ -16,6 +16,7 @@ Toch zitten er ook een aantal nadelen aan het gebruik van azure storage. Zo moet
 Het verschil tussen file- en blobstorage is de manier waarop data word verwerkt en opgeslagen. Zo worden bestanden in file storage gestructureerd opgeslagen en geordend opgeslagen waar bestanden in blob storage ongestructureerd en in raw vorm wordt opgeslagen. Dit is handig wanneer je veel verschillende ongestructureerde data typen hebt zoals foto's, video's of muziek. Om deze reden is het ook een betere optie om blob storage te gebruiken voor het opslaan van afbeeldingen.
 
 # Internationalisatie
+## Tekstvertalingen
 
 Voor het vertalen van al onze statische text binnen Vue.js is er eigenlijk een bekende plugin beschikbaar: [vue-i18n](https://vue-i18n.intlify.dev/).
 
@@ -24,3 +25,6 @@ Vervolgens hebben we de keuze om handmatig de strings te vertalen, of om massave
 De BabelEdit optie kost overigens ook nog [40 euro per jaar](https://www.codeandweb.com/store/babeledit) en heeft een bepaald quotum. Niet ideaal, en zeer waarschijnlijk te duur voor onze use-case.
 
 Voor deze vertalingen maak ik gebruik van i18n. Ik gebruik [deze tutorial](https://betterprogramming.pub/vue-i18n-ultimate-guide-fb3d9db48c94). In de tutorial spreekt men over het ophalen van de locale van de browser. Dit wil ik voorkomen door als standaardtaal Nederlands te gebruiken, en als fallbacktaal Engels. De gebruiker zal kunnen kiezen tussen Nederlands en Engels. Er zijn uitbreidingsmogelijkheden als er vraag naar is.
+
+## Datum en tijd
+_TBD_
