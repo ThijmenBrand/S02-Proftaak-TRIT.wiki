@@ -18,13 +18,13 @@ Het verschil tussen file- en blobstorage is de manier waarop data word verwerkt 
 # Internationalisatie
 ## Tekstvertalingen
 
-Voor het vertalen van al onze statische text binnen Vue.js is er eigenlijk een bekende plugin beschikbaar: [vue-i18n](https://vue-i18n.intlify.dev/).
+Voor het vertalen van al onze statische text binnen Vue.js is er een bekende plugin beschikbaar: [vue-i18n](https://vue-i18n.intlify.dev/).
 
-Vervolgens hebben we de keuze om handmatig de strings te vertalen, of om massavertalingen te doen met een programma als [BabelEdit](https://www.codeandweb.com/babeledit). Vooralsnog is het voldoende voor ons om alleen de statische strings te vertalen, dus neigen we naar het handmatig vertalen van de strings met i18n. Relatief gezien hebben we niet al te veel statische strings, denk hierbij aan de menu's en headers.
+Er zijn twee strategieën om massavertalingen te doen. Semi-automatisch met een programma als [BabelEdit](https://www.codeandweb.com/babeledit), of handmatig. Voor de kleiene scope van het project is het voldoende om het handmatig te doen. Er is immers maar een klein aantal statische strings aanwezig, denk bijvoorbeeld aan menu's en headers.
 
-De BabelEdit optie kost overigens ook nog [40 euro per jaar](https://www.codeandweb.com/store/babeledit) en heeft een bepaald quotum. Niet ideaal, en zeer waarschijnlijk te duur voor onze use-case.
+De BabelEdit optie kost [40 euro per jaar](https://www.codeandweb.com/store/babeledit) en heeft een quotum. Niet ideaal, en te duur voor onze use-case.
 
-Voor deze vertalingen maak ik gebruik van i18n. Ik gebruik [deze tutorial](https://betterprogramming.pub/vue-i18n-ultimate-guide-fb3d9db48c94). In de tutorial spreekt men over het ophalen van de locale van de browser. Dit wil ik voorkomen door als standaardtaal Nederlands te gebruiken, en als fallbacktaal Engels. De gebruiker zal kunnen kiezen tussen Nederlands en Engels. Er zijn uitbreidingsmogelijkheden als er vraag naar is.
+i18n wordt gebruikt om de vertalingen te weergeven. Door een standaardtaal en fallbacktaal te gebruiken, is het systeem privacybestendig. Het achterhalen van de locale door het op te vragen van de browser van de gebruiker wordt hierdoor vermeden. De gebruiker zal de site in de hoofdtaal Nederlands zien, en heeft de keuze om te switchen naar het Engels. Als er vraag naar is, dan is het mogelijk om extra talen toe te voegen aan de applicatie, echter zal dit wel vertaaltijd kosten.
 
 ## Datum en tijd
 De publicatiedatum van artikelen wordt weergegeven in het formaat van de taal die de gebruiker hebt ingesteld in zijn browser.
