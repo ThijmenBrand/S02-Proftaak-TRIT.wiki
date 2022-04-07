@@ -27,7 +27,8 @@ De BabelEdit optie kost overigens ook nog [40 euro per jaar](https://www.codeand
 Voor deze vertalingen maak ik gebruik van i18n. Ik gebruik [deze tutorial](https://betterprogramming.pub/vue-i18n-ultimate-guide-fb3d9db48c94). In de tutorial spreekt men over het ophalen van de locale van de browser. Dit wil ik voorkomen door als standaardtaal Nederlands te gebruiken, en als fallbacktaal Engels. De gebruiker zal kunnen kiezen tussen Nederlands en Engels. Er zijn uitbreidingsmogelijkheden als er vraag naar is.
 
 ## Datum en tijd
-De publicatiedatum van artikelen geven we weer in het format van de taal die je hebt ingesteld in je browser.
-Dit betekend dus dat de gebruiker zijn browser op Nederlands heeft staan dat een datum bijvoorbeeld wordt weergeven als 21-4-2022, terwijl iemand die zijn browser taal op USA heeft staan de datum weergeven krijgt als 4-21-2022.
-Dit betekend dat de datum bijvoorbeeld staat op 21-4-2022 als de gebruiker zijn browser taal op Nederlands heeft staan. Als de browser op Amerikaans-Engels staat, wordt de datum weergeven als 4-21-2022.
-Later willen we misschien nog kijken of we ook een globale variabele voor de taal kunnen aanmaken zodat de gebruiker zijn preferentie kan instellen.
+De publicatiedatum van artikelen wordt weergegeven in het formaat van de taal die de gebruiker hebt ingesteld in zijn browser.
+
+Als de gebruiker zijn browser op Nederlands heeft staan, wordt de datum weergeven als `21-4-2022`. Bij Amerikaans-Engels ziet hij `4/21/2022`.
+
+In een volgend statium wordt er een globale variable aangemaakt voor de locale. De gebruiker kan dan zelf zijn voorkeur instellen.
