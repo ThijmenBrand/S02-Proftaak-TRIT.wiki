@@ -28,5 +28,6 @@ Voor deze vertalingen maak ik gebruik van i18n. Ik gebruik [deze tutorial](https
 
 ## Datum en tijd
 De publicatiedatum van artikelen geven we weer in het format van de taal die je hebt ingesteld in je browser.
-Dit betekend dus dat als de gebruiker zijn browser op Nederlands heeft staan dat een datum bijvoorbeeld wordt weergeven als 21-4-2022, terwijl iemand die zijn browser taal op USA heeft staan de datum weergeven krijgt als 4-21-2022.
+Dit betekend dus dat de gebruiker zijn browser op Nederlands heeft staan dat een datum bijvoorbeeld wordt weergeven als 21-4-2022, terwijl iemand die zijn browser taal op USA heeft staan de datum weergeven krijgt als 4-21-2022.
+Dit betekend dat de datum bijvoorbeeld staat op 21-4-2022 als de gebruiker zijn browser taal op Nederlands heeft staan. Als de browser op Amerikaans-Engels staat, wordt de datum weergeven als 4-21-2022.
 Later willen we misschien nog kijken of we ook een globale variabele voor de taal kunnen aanmaken zodat de gebruiker zijn preferentie kan instellen.
