@@ -14,3 +14,13 @@ Het voordeel van deze optie is dat je geen zorgen hoeft te maken over het hosten
 Toch zitten er ook een aantal nadelen aan het gebruik van azure storage. Zo moet je een securty key gebruiken om bij de bestanden te kunnen, dit houdt in dat je deze key aan je client applicaties moet geven wat zwakheden met zich mee kan brengen.
 
 Het verschil tussen file- en blobstorage is de manier waarop data word verwerkt en opgeslagen. Zo worden bestanden in file storage gestructureerd opgeslagen en geordend opgeslagen waar bestanden in blob storage ongestructureerd en in raw vorm wordt opgeslagen. Dit is handig wanneer je veel verschillende ongestructureerde data typen hebt zoals foto's, video's of muziek. Om deze reden is het ook een betere optie om blob storage te gebruiken voor het opslaan van afbeeldingen.
+
+# Internationalisatie
+
+Voor het vertalen van al onze statische text binnen Vue.js is er eigenlijk een bekende plugin beschikbaar: [vue-i18n](https://vue-i18n.intlify.dev/).
+
+Vervolgens hebben we de keuze om handmatig de strings te vertalen, of om massavertalingen te doen met een programma als [BabelEdit](https://www.codeandweb.com/babeledit). Vooralsnog is het voldoende voor ons om alleen de statische strings te vertalen, dus neigen we naar het handmatig vertalen van de strings met i18n. Relatief gezien hebben we niet al te veel statische strings, denk hierbij aan de menu's en headers.
+
+De BabelEdit optie kost overigens ook nog [40 euro per jaar](https://www.codeandweb.com/store/babeledit) en heeft een bepaald quotum. Niet ideaal, en zeer waarschijnlijk te duur voor onze use-case.
+
+Voor deze vertalingen maak ik gebruik van i18n. Ik gebruik [deze tutorial](https://betterprogramming.pub/vue-i18n-ultimate-guide-fb3d9db48c94). In de tutorial spreekt men over het ophalen van de locale van de browser. Dit wil ik voorkomen door als standaardtaal Nederlands te gebruiken, en als fallbacktaal Engels. De gebruiker zal kunnen kiezen tussen Nederlands en Engels. Er zijn uitbreidingsmogelijkheden als er vraag naar is.
