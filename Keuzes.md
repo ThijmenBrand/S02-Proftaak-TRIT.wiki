@@ -31,4 +31,4 @@ De publicatiedatum van artikelen wordt weergegeven in het formaat van de taal di
 
 Als de gebruiker zijn browser op Nederlands heeft staan, wordt de datum weergeven als `21-4-2022`. Bij Amerikaans-Engels ziet hij `4/21/2022`.
 
-In een volgend statium wordt er een globale variable aangemaakt voor de locale. De gebruiker kan dan zelf zijn voorkeur instellen.
+In een volgend statium wordt er een globale variable aangemaakt voor de locale. De gebruiker kan dan zelf zijn voorkeur instellen. Zo wordt ook de privacy van de gebruiker beter waargeborgen.
