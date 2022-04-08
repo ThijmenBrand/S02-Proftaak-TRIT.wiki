@@ -32,3 +32,6 @@ De publicatiedatum van artikelen wordt weergegeven in het formaat van de taal di
 Als de gebruiker zijn browser op Nederlands heeft staan, wordt de datum weergeven als `21-4-2022`. Bij Amerikaans-Engels ziet hij `4/21/2022`.
 
 In een volgend statium wordt er een globale variable aangemaakt voor de locale. De gebruiker kan dan zelf zijn voorkeur instellen. Zo wordt ook de privacy van de gebruiker beter waargeborgen.
+
+# Login feature
+Er zijn een aantal manier om in te loggen. Zo kan je gebruik maken van een SSO of een eigen login systeem opzetten met gebruikers. Om rockstars toegang te geven tot bepaalde features binnen de applicatie kan er gebruik worden gemaakt van de Microsoft SSO. Dit werkt met OAuth 2.0 en het laat het autorisatie process aan microsoft over. 
