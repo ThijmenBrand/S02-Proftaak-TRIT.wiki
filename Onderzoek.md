@@ -38,3 +38,9 @@ Er zijn een aantal manier om in te loggen. Zo kan je gebruik maken van een SSO o
 
 # Unieke gebruikers identificeren
 Het identificeren van unieke gebruiker is een af en toe gevaarlijke klus. Vooral wanneer je geen gebruik wil maken van cookies. En binnen traditionele website architecturen zijn neer nog wel manieren voor. Zoals een ETAG of canvas scanning. Maar dit werkt allemaal met individuele server request welke niet opgaan voor onze single page vue applicatie. Dus moeten we iets anders bedenken. We zouden kunnen kijken naar browser fingerprinting, er is namelijk door middel van javascript een heleboel openbare informatie te verkrijgen over de gebruiker. Zo kunnen we de browser info zien, maar ook de hardware van een gebruiker en op deze manier kunnen we met 99% accuraatheid weten of en dat een gebruiker al een pagina heeft bezocht. Maar de meest belovende optie die ik tot nu toe heb gevonden is gebruik maken van localstorage. In de local storage kunnen we van alles op slaan. Dus we zouden ook voor iedere nieuwe gebruiker een uniek ID kunnen genereren en iedere keer dat een gebruiker een artikel pagina bezoekt het id van dat artikel opslaan in de local storage. Op deze manier weten we absoluut niks over de gebruiker zelf, gebruiken we geen cookies maar wanneer we deze data naar de api sturen wel of een gebruiker al een pagina heeft bezocht. Dit is handig voor bijvoorbeeld een viewcount.
+
+#Spotify  cookies
+https://cookiedatabase.org/cookie/spotify/sp_landing/ = (Marketing/tracking)
+https://cookiedatabase.org/cookie/spotify/sp_t/ = (Marketing/tracking)
+
+https://www.sustainalize.com/cookie-policy/#:~:text=The%20sp_t%20cookie%20is%20set,related%20to%20the%20audio%20content.&text=The%20cookie%20is%20set%20by%20the%20GDPR%20Cookie%20Consent%20plugin,to%20the%20use%20of%20cookies.
