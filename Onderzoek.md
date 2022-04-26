@@ -1,3 +1,5 @@
+Michon vragen: Hoe wil je precies het rockstar on demand process en hoe wil je het commenten zonder rockstar. Moet er een apparte login komen of kan dit ook dmv die UUID
+
 Binnen het project worden verschillende software keuzes gemaakt. Deze keuzes zullen hier worden gedocumenteerd.
 
 # Files en images
