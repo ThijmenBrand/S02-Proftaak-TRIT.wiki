@@ -46,3 +46,6 @@ https://cookiedatabase.org/cookie/spotify/sp_landing/ = (Marketing/tracking)
 https://cookiedatabase.org/cookie/spotify/sp_t/ = (Marketing/tracking)
 
 https://www.sustainalize.com/cookie-policy/#:~:text=The%20sp_t%20cookie%20is%20set,related%20to%20the%20audio%20content.&text=The%20cookie%20is%20set%20by%20the%20GDPR%20Cookie%20Consent%20plugin,to%20the%20use%20of%20cookies.
+
+# Azure AD calender
+https://www.syncfusion.com/blogs/post/how-to-access-microsoft-graph-calendar-events-with-syncfusion-blazor-scheduler.aspx
