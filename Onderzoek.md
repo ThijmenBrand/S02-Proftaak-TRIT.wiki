@@ -49,3 +49,4 @@ https://www.sustainalize.com/cookie-policy/#:~:text=The%20sp_t%20cookie%20is%20s
 
 # Azure AD calender
 https://www.syncfusion.com/blogs/post/how-to-access-microsoft-graph-calendar-events-with-syncfusion-blazor-scheduler.aspx
+https://docs.microsoft.com/en-us/graph/api/calendar-getschedule?view=graph-rest-1.0&tabs=http
