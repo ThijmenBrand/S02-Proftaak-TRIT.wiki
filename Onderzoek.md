@@ -47,7 +47,21 @@ https://cookiedatabase.org/cookie/spotify/sp_t/ = (Marketing/tracking)
 
 https://www.sustainalize.com/cookie-policy/#:~:text=The%20sp_t%20cookie%20is%20set,related%20to%20the%20audio%20content.&text=The%20cookie%20is%20set%20by%20the%20GDPR%20Cookie%20Consent%20plugin,to%20the%20use%20of%20cookies.
 
+# Azure AD
+Azure AD is de cloud omgeving waarin bijna ieder bedrijf zijn applicaties en data heeft staan. Hier staat dan ook alle informatie over iedere medewerker binnen een bedrijf en in dit geval RockstarsIT. Het doel van dit project is de mogelijkheid dat rockstars artikelen kunnen schrijven en publiceren op een platform. De manier waarop we dit nu aanpakken is niet schaalbaar en vergt een boel extra werk. Op dit moment moet een rockstar handmatig worden toegevoegd aan de database waarna deze artikelen kan schrijven. Wat we eigen zouden willen is de mogelijkheid om azure ad accounts te gebruiken. Deze kunnen dan worden toegevoegd aan tribes en artikelen. Op deze manier hoef je niks anders op te slaan dan een Azure User Id. 
+Deze User id wordt opgeslagen en meegestuurd naar de front-end wanneer nodig. En in de front-end kan dan een API request naar de zogenaamde Azure Graph api gestuurd worden die de informatie over die specifieke rockstar verschaft.
+
+## Implementatie voorstel
+Ik weet niet exact hoe het zit met de azure AD van rockstars IT. Maar ik verwacht dat er een RBAC (Role-based access controll) hebben waarin de rockstars hun rollen staan. (rockstar, special agent of tribe lead). Op basis van deze RBAC kunnen we permissies toekennen. Daarnaast moet een rockstar aan een tribe toegevoegd kunnen worden. Dit kan een tribe lead doen met zijn rol.
+
+Twee opties: 
+1: We slaan de azure AD data op in onze database en geven die met onze api terug. (en in de front-end sturen we een request voor de PF)
+2: We slaan alleen de azure user id op en maken aan de hand daarvan requests naar de graph api om de bijbehorende info te krijgen. (backend)
+
 # Azure AD calender
+Doormiddel van de eerder genoemde techniek kunnen we ook een request sturen naar de Azure graph api om een agenda op te vragen of een item toe te voegen. Op de manier waarop we nu users behandelen is dit niet mogelijk omdat we geen azure data gebruiken.
+
+
 https://www.syncfusion.com/blogs/post/how-to-access-microsoft-graph-calendar-events-with-syncfusion-blazor-scheduler.aspx
 https://docs.microsoft.com/en-us/graph/api/calendar-getschedule?view=graph-rest-1.0&tabs=http
 
