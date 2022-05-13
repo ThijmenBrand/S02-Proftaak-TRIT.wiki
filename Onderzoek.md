@@ -17,6 +17,18 @@ Toch zitten er ook een aantal nadelen aan het gebruik van azure storage. Zo moet
 
 Het verschil tussen file- en blobstorage is de manier waarop data word verwerkt en opgeslagen. Zo worden bestanden in file storage gestructureerd opgeslagen en geordend opgeslagen waar bestanden in blob storage ongestructureerd en in raw vorm wordt opgeslagen. Dit is handig wanneer je veel verschillende ongestructureerde data typen hebt zoals foto's, video's of muziek. Om deze reden is het ook een betere optie om blob storage te gebruiken voor het opslaan van afbeeldingen.
 
+Azure storage account
+Voor het opslaan van foto’s maken we gebruik van een azure storage account. Hierin kunnen makkelijk alle soorten bestanden opgeslagen wordt. Een azure storage account werkt door middel van containers en een container bevat dan de bestanden. (foto’s in ons geval). We hebben drie containers. Een profilepictures container waar alle profiel foto’s van de rockstars worden opgeslagen. Een tribepictures waar alle tribe foto’s worden opgeslagen en een overig waar alle foto’s voor artikelen worden opgeslagen.
+Een bestand in de storage account kan je gemakkelijk door middel van een api request ophalen. Je kan de url opmaken met drie gegevens. De storage account, de container en de file naam. 
+https://<storageaccountnaam>.blob.core.windows.net/<containernaam>/<filenaam>
+De storageaccount naam is: tritkdpstorageaccount
+De namen van de containers zijn: profilepictures en tribepictures.
+De rest van de gegevens is te vinden in de azure.
+
+Meer info
+https://docs.microsoft.com/nl-nl/azure/storage/blobs/storage-quickstart-blobs-portal
+https://docs.microsoft.com/nl-nl/azure/storage/blobs/storage-quickstart-blobs-dotnet?tabs=environment-variable-windows
+
 # Internationalisatie
 ## Tekstvertalingen
 
